@@ -1,0 +1,1076 @@
+// [{
+//   "@odata.context": "https://api.mlsprovider.com/odata/$metadata#Property",
+//   "value": [
+//     {
+//       "ListingKey": "abc-xyz-123",
+//       "ListingId": "MLS123456",
+//       "StandardStatus": "Active",
+//       "ListingContractDate": "2025-06-01T00:00:00Z",
+//       "PropertyType": "Residential",
+//       "PropertySubType": "Single Family Residence",
+//       "ListPrice": 725000,
+//       "OriginalListPrice": 750000,
+//       "BedroomsTotal": 4,
+//       "BathroomsTotalInteger": 3,
+//       "BathroomsFull": 2,
+//       "BathroomsHalf": 1,
+//       "LivingArea": 2750,
+//       "LotSizeArea": 0.35,
+//       "LotSizeUnits": "Acres",
+//       "YearBuilt": 2018,
+//       "StreetNumber": "1234",
+//       "StreetName": "Oakwood",
+//       "StreetSuffix": "Dr",
+//       "City": "San Diego",
+//       "StateOrProvince": "CA",
+//       "PostalCode": "92129",
+//       "Country": "USA",
+//       "Latitude": 32.9876,
+//       "Longitude": -117.1234,
+//       "PublicRemarks": "This beautifully maintained 4-bedroom home features modern updates, a spacious backyard, and is located in a quiet cul-de-sac near top-rated schools.",
+//       "Photos": [],
+//       "ListAgentName": "John Smith",
+//       "ListAgentEmail": "john.smith@realtygroup.com",
+//       "ListOfficeName": "Sunshine Realty",
+//       "ListOfficePhone": "619-555-1234",
+//       "ModificationTimestamp": "2025-07-15T16:45:00Z",
+//       "MlsStatus": "Active",
+//       "Cooling": "Central Air",
+//       "Heating": "Forced Air",
+//       "GarageSpaces": 2,
+//       "AssociationFee": 150,
+//       "AssociationFeeFrequency": "Monthly"
+//     }
+//   ],
+//   "community_name": "Courtyards at Traditions",
+//   "overview": "Golf courseLakeParkTrailsNestled in a premier Cumming location at Major's Road and Hwy. 9 is Traton's newest 55+ age-restricted community, Courtyards at Traditions. Just minutes from the area's best shopping, dining, recreation and health care facilities, this new 55+ age-restricted community will feature 42 thoughtfully crafted ranch homes offering beautiful and functional features including ample storage space, two-or-three-car garages, 10 ft. ceilings, gourmet kitchens with large islands, luxurious owner's suites, bonus room options and optional second levels for even more living space. In addition, each home will boast its own personal courtyard, perfect for soaking up the warm sun, enjoying a hot cup of coffee, sipping on ice cold sweet tea, planting the perfect container garden, entertaining guests and so much more! Lawncare is included at Courtyards at Traditions, which means our homeowners can leave their lawnmowers behind leaving more time for enjoying the best life has to offer. The community is ideally located just minutes from GA 400 and outstanding shopping, dining, social activities, trails and entertainment including Big Green Parkway, The Collection at Forsyth, Avalon, North Point Mall, Vickery Village, the Forsyth County YMCA and Onelife Fitness. Forsyth County is also known for its golf courses, festivals and local attractions such as the Sawnee Mountain Preserve and Lake Lanier. For over 50 years, locally-owned Traton Homes has been building quality homes of exceptional craftsmanship and value. We invite you to discover \"Altogether More\" prime location, outstanding quality and beautifully crafted home designs at Courtyards at Traditions.",
+//   "features": [
+//     "Golf course",
+//     "Lake",
+//     "Park",
+//     "Trails"
+//   ],
+//   "neighborhood": "Community location7220 Major Road  Cumming, GA 300407220 Major Road  Cumming, GA 30040 Free brochure Get directions from: Please enter a valid location or select an item from the list. Show route Driving directions to sales center  View driving directions      Hide driving directions    This community is at the corner of Majors Rd. and Hwy 9 in Cumming. Heading North on 400, exit 12 (McFarland Pkwy)to the West (left). Turn Left on Union Hill Rd. and stay on until you hit Mullinax Rd. Turn Right on Post Rd. until you see Majors Rd. Turn left and community is on the corner. GPS address: 7220 Majors Rd. Cumming, Ga. 30040",
+//   "neighborhood_map_link": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+//   "school_details": [
+//     "Kelly Mill Elementary School   Elementary school.\u00a0 Grades PK to 5.Public schoolTeacher - student ratio: 1:16Students enrolled: 1057   1180 Chamblee Gap Rd, Cumming, GA, 30040   678-965-4953 Hendricks Middle School   Middle school.\u00a0 Grades 6 to 8.Public schoolTeacher - student ratio: 1:19Students enrolled: 1346   4950 Hyde Rd, Cumming, GA, 30040   678-965-5038 Forsyth Central High School   High school.\u00a0 Grades 9 to 12.Public schoolTeacher - student ratio: 1:16Students enrolled: 2372   131 Almon C Hill Dr, Cumming, GA, 30040   770-887-8151"
+//   ],
+//   "amenities_details": [
+//     "Amenities   Green programEnergy Efficient FeaturesOverall informationNeighborhood amenitiesCommunity & neighborhood   Local points of interestVickery VillageThe Collection at ForsythNorth Point MallLake   Health and fitnessForsyth County YMCAOneLife FitnessGolf CourseTrails   Community services & perksHOA Fees: $200/monthFirepitParkNeighborhood amenities    Grocery stores   Kroger1.06 miles away5550 Bethelview RdPublix1.27 miles away5475 Bethelview RdIngles Market1.40 miles away6055 Bethelview RdPublix2.42 miles away4900 Atlanta HwyKroger2.93 miles away1595 Peachtree Pkwy    Specialized stores   Nothing Bundt Cakes1.22 miles away410 Peachtree PkwyFrutta Bowls1.23 miles away410 Peachtree PkwyAmore Mio1.33 miles away5955 Bethelview RdCoppenrath USA1.41 miles away5991 Parkway North BlvdSugar & Sprinkles By Suj2.48 miles away4850 Sabino Bnd    Restaurants   Los Maguey1.09 miles away5456 Bethelview RdVendetti's Pizza, Pasta & Grill1.12 miles away5456 Bethelview RdTin Drum Asian Kitchen1.13 miles away410 Peachtree PkwyChicken Salad Chick1.13 miles away410 Peachtree PkwyChick'ncone1.13 miles away410 Peachtree Pkwy    Coffee shops   Starbucks1.06 miles away5550 Bethelview RdTropical Smoothie Cafe1.15 miles away5740 Steeplechase BlvdDunkin'1.16 miles away5470 Bethelview RdStarbucks1.30 miles away2320 Atlanta HwyStarbucks1.43 miles away435 Peachtree Pkwy    Shopping   CST Apparel Inc0.22 mile away6515 Oak Valley DrDSW Designer Shoe Warehouse1.10 miles away410 Peachtree PkwyJos. A Bank1.13 miles away410 Peachtree PkwyAmerican Eagle Store1.14 miles away410 Peachtree PkwyCopper Closet LLC1.14 miles away410 Peachtree Pkwy    Bars & nightlife   Marlow's Tavern1.18 miles away410 Peachtree PkwyCarrabba's Italian Grill1.32 miles away420 Peachtree PkwyRosati's Sports Pub1.46 miles away415 Peachtree PkwyVillage Italian2.13 miles away5772 N VickeryLongHorn Steakhouse3.32 miles away1135 Bluegrass CtPlease note this information may vary. If you come across anything inaccurate, please contact us."
+//   ],
+//   "builder_details": "Builder detailsTraton HomesFounded in 1971 by brothers Bill and Milburn Poston and based in Marietta, Georgia, family-owned Traton Homes is one of metro Atlanta\u2019s oldest home builders. We\u2019re also one of the most innovative, combining traditional building practices with a passion for the latest systems & styles. From full-featured townhomes to 55+ active adult homes to single-family detached homes, we build outstanding quality and value into every home. That means the best value today, and the opportunity for the best resale value tomorrow. We\u2019ve been honored with numerous awards over the years. We are an eight-time recipient of the Guildmaster Award for customer service excellence and have won more than 50 OBIE Awards presented by the Greater Atlanta HBA. Our proudest achievement is that countless homeowners have chosen us for a second, or even a third new home. We\u2019re also known as an employer of choice, and take pride in the loyalty of our team members. \u201cThere\u2019s something about a Traton home.\u201d We hear it often from real estate professionals and buyers. We\u2019re constantly working to elevate that \u201csomething,\u201d which we refer to as \u201cAltogether More!\u201d With over50 years in business, we know our buyers\u2019 wants and needs and where they want to live. Walkable communities, easy thoroughfare access, exceptional shopping and dining, and the conveniences that make life relaxing and fun. We also make it enjoyable to personalize your new home. At our Design Center you\u2019ll find a wide variety of options from which to choose. Our design consultants help buyers review these options and select features that turn a house into a one-of-a-kind home. At Traton Homes, we are happy to attract the newest generation of homeowners, even as we continue to delight their parents and grandparents who choose Traton time and time again.View full builder profile > View builder\u2019s website >"
+// },
+// {
+//   "id": "4bd4ea23-ec0f-48cd-b85c-d47a27bee7ad",
+//   "name": "independent House 2",
+//   "description": "",
+//   "pages": [
+//     {
+//       "id": "cc34aa0d-9fe8-4ea1-a903-4235f00262fa",
+//       "name": "Page 1",
+//       "elements": [
+//         {
+//           "type": "image",
+//           "x": 559.8988262606258,
+//           "y": 0,
+//           "width": 140.10117373937422,
+//           "height": 105.07588030453066,
+//           "properties": {
+//             "src": "https://images.pexels.com/photos/279746/pexels-photo-279746.jpeg",
+//             "alt": "pexels-julia-kuzenkov-442028-1974596.jpg",
+//             "borderRadius": 0,
+//             "filter": "none",
+//             "isBackground": false,
+//             "backgroundMode": 0,
+//             "sectionRect": {
+//               "x": 1,
+//               "y": 1,
+//               "width": 500,
+//               "height": 500
+//             },
+//             "isImgPreview": false,
+//             "zIndex": 1
+//           },
+//           "id": "918e01dd-fce8-43f6-864c-5c5d8968b7fa",
+//           "rotation": 28.072971596308115
+//         },
+//         {
+//           "type": "image",
+//           "x": 385,
+//           "y": 72,
+//           "width": 200,
+//           "height": 150,
+//           "properties": {
+//             "src": "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg",
+//             "alt": "pexels-binyaminmellish-1396132.jpg",
+//             "borderRadius": 0,
+//             "filter": "none",
+//             "isBackground": true,
+//             "backgroundMode": 0,
+//             "sectionRect": {
+//               "x": 1,
+//               "y": 1,
+//               "width": 500,
+//               "height": 500
+//             },
+//             "isImgPreview": false,
+//             "zIndex": 2,
+//             "isCrop": false
+//           },
+//           "id": "c03b7f32-5d7a-4c24-9133-6f22d99eb8cf"
+//         },
+//         {
+//           "type": "button",
+//           "x": 221,
+//           "y": 214,
+//           "width": 120,
+//           "height": 40,
+//           "properties": {
+//             "text": "open modal",
+//             "backgroundColor": "#103776",
+//             "color": "#ffffff",
+//             "borderRadius": 31,
+//             "fontSize": 14,
+//             "fontWeight": "medium",
+//             "action": "click",
+//             "href": "https://www.nzminds.com/",
+//             "openMode": "modal",
+//             "isPreview": true,
+//             "zIndex": 3
+//           },
+//           "id": "041b4d7b-d333-4ffd-84dd-0cdc1407fa91"
+//         },
+//         {
+//           "type": "button",
+//           "x": 430,
+//           "y": 36,
+//           "width": 120,
+//           "height": 40,
+//           "properties": {
+//             "text": "External",
+//             "backgroundColor": "#14cedf",
+//             "color": "#ffffff",
+//             "borderRadius": 6,
+//             "fontSize": 14,
+//             "fontWeight": "medium",
+//             "action": "click",
+//             "href": "https://ant.design/components/upload",
+//             "openMode": "newtab",
+//             "isPreview": false,
+//             "zIndex": 4
+//           },
+//           "id": "158b3619-6de0-4354-94c7-8343b9ea816a"
+//         }
+//       ],
+//       "background": {
+//         "color": "#ffffff"
+//       }
+//     },
+//     {
+//       "id": "2fe4569b-d44d-474b-a3c0-ec8c1f1fd8c9",
+//       "name": "Page 2",
+//       "elements": [
+//         {
+//           "type": "button",
+//           "x": 119,
+//           "y": 77,
+//           "width": 120,
+//           "height": 40,
+//           "properties": {
+//             "text": "Flip Button",
+//             "backgroundColor": "#3bf6d1",
+//             "color": "#131212",
+//             "borderRadius": 6,
+//             "fontSize": 14,
+//             "fontWeight": "medium",
+//             "action": "click",
+//             "href": "https://www.nzminds.com/",
+//             "openMode": "modal",
+//             "isPreview": false,
+//             "zIndex": 1,
+//             "flipX": true
+//           },
+//           "id": "39f52f01-39d5-4ae2-aa88-143b6de2da6a"
+//         },
+//         {
+//           "type": "image",
+//           "x": 210,
+//           "y": 100,
+//           "width": 200,
+//           "height": 150,
+//           "properties": {
+//             "src": "https://images.pexels.com/photos/259950/pexels-photo-259950.jpeg",
+//             "alt": "pexels-curtis-adams-1694007-3555615.jpg",
+//             "borderRadius": 0,
+//             "filter": "none",
+//             "isBackground": true,
+//             "backgroundMode": 0,
+//             "sectionRect": {
+//               "x": 1,
+//               "y": 1,
+//               "width": 500,
+//               "height": 500
+//             },
+//             "isImgPreview": false,
+//             "zIndex": 2,
+//             "flipX": true,
+//             "isCrop": false
+//           },
+//           "id": "cba1461c-48a8-4263-bb5d-d50f67cc5042"
+//         },
+//         {
+//           "type": "hotspot",
+//           "x": 500,
+//           "y": 98,
+//           "width": 32,
+//           "height": 32,
+//           "properties": {
+//             "tooltipHeader": "Flip property",
+//             "tooltipBody": "This is a custom tooltip for this hotspot.",
+//             "fill": "#ff5722",
+//             "stroke": "#fff",
+//             "strokeWidth": 2,
+//             "opacity": 1,
+//             "zIndex": 3
+//           },
+//           "id": "1f2806a0-288c-45bf-9ff4-672388802961",
+//           "rotation": 0
+//         }
+//       ],
+//       "background": {
+//         "color": "#ffffff"
+//       }
+//     },
+//     {
+//       "id": "7eff74a6-47f0-455f-b814-99f07461f083",
+//       "name": "Page 3",
+//       "elements": [
+//         {
+//           "type": "text",
+//           "x": 31,
+//           "y": 191,
+//           "width": 203,
+//           "height": 53,
+//           "properties": {
+//             "text": "Rooms",
+//             "zIndex": 1,
+//             "textType": "heading",
+//             "color": "#611212",
+//             "textAlign": "center",
+//             "fontFamily": "Georgia"
+//           },
+//           "id": "a2046fe8-3418-440e-81b6-0dd053cd74f4",
+//           "rotation": 0
+//         },
+//         {
+//           "type": "image",
+//           "x": 114,
+//           "y": 105,
+//           "width": 200,
+//           "height": 150,
+//           "properties": {
+//             "src": "https://images.pexels.com/photos/462235/pexels-photo-462235.jpeg",
+//             "alt": "pexels-thgusstavo-2102587.jpg",
+//             "borderRadius": 0,
+//             "filter": "none",
+//             "isBackground": true,
+//             "backgroundMode": 0,
+//             "sectionRect": {
+//               "x": 1,
+//               "y": 1,
+//               "width": 500,
+//               "height": 500
+//             },
+//             "isImgPreview": false,
+//             "zIndex": 2,
+//             "isCrop": false
+//           },
+//           "id": "e22052b3-249d-42cd-835d-9bf92f9d17fe"
+//         }
+//       ],
+//       "background": {
+//         "color": "#ffffff"
+//       }
+//     },
+//     {
+//       "id": "10abbc80-841b-4f1f-845a-c00296195058",
+//       "name": "Page 4",
+//       "elements": [
+//         {
+//           "type": "text",
+//           "x": 195,
+//           "y": 106,
+//           "width": 204,
+//           "height": 54,
+//           "properties": {
+//             "text": "Location ",
+//             "zIndex": 1
+//           },
+//           "id": "d5b24ba3-f3c2-4259-8369-632ddaf0412d",
+//           "rotation": 0,
+//           "_editing": false
+//         },
+//         {
+//           "type": "map",
+//           "x": 338,
+//           "y": 206,
+//           "width": 41,
+//           "height": 41,
+//           "properties": {
+//             "location": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.798105117676!2d88.48798487428758!3d22.586653232457!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a020ac7b088374f%3A0x744b574c82e9efeb!2sEcospace%2C%20Premises%20-%2011F%2F12%2C%20Campus%20-%202B%2C%20Action%20Area%20II%2C%20Newtown%2C%20New%20Town%2C%20Chakpachuria%2C%20West%20Bengal%20700156!5e0!3m2!1sen!2sin!4v1753264690164!5m2!1sen!2sin\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>",
+//             "iconColor": "#1677ff",
+//             "iconSize": 32,
+//             "zIndex": 2
+//           },
+//           "id": "b1e9837a-2e58-4374-9017-a506ea4d4e7c",
+//           "rotation": 0
+//         },
+//         {
+//           "type": "image",
+//           "x": 100,
+//           "y": 100,
+//           "width": 200,
+//           "height": 150,
+//           "properties": {
+//             "src": "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg",
+//             "alt": "pexels-julia-kuzenkov-442028-1974596.jpg",
+//             "borderRadius": 0,
+//             "filter": "none",
+//             "isBackground": true,
+//             "backgroundMode": 0,
+//             "sectionRect": {
+//               "x": 1,
+//               "y": 1,
+//               "width": 500,
+//               "height": 500
+//             },
+//             "isImgPreview": false,
+//             "zIndex": 3,
+//             "isCrop": false
+//           },
+//           "id": "2eb124bb-8407-4e33-acc3-a43d15dc7c8f"
+//         }
+//       ],
+//       "background": {
+//         "color": "#ffffff"
+//       }
+//     },
+//     {
+//       "id": "7f5fe268-8dec-4944-9a0c-482af19d9200",
+//       "name": "Page 5",
+//       "elements": [
+//         {
+//           "type": "text",
+//           "x": 59.97278538231956,
+//           "y": 183.11523825098277,
+//           "width": 373.02721461768044,
+//           "height": 108.61447141923452,
+//           "properties": {
+//             "text": "2BHK Budget Flat\nSpacious Penthouse\nIndependent House with Garden\nLuxury Villa with Private Pool",
+//             "zIndex": 1,
+//             "color": "#d42145fa",
+//             "textType": "list",
+//             "fontFamily": "Comic Sans MS",
+//             "fontWeight": "bold"
+//           },
+//           "id": "8bf7518b-54d1-4411-9e17-0213bc77a22b",
+//           "rotation": 6.617309244675222
+//         },
+//         {
+//           "type": "hyperlink",
+//           "x": 414.0018528553096,
+//           "y": 221.14252974398403,
+//           "width": 253.5574156746032,
+//           "height": 62.83320932539683,
+//           "properties": {
+//             "text": "Click Here",
+//             "href": "https://example.com",
+//             "color": "#0dd427",
+//             "fontSize": 27,
+//             "underline": true,
+//             "zIndex": 2
+//           },
+//           "id": "447afbfa-f9ca-4af2-a06c-696fa90f2105",
+//           "rotation": 356.19518370229514
+//         },
+//         {
+//           "type": "image",
+//           "x": 100,
+//           "y": 100,
+//           "width": 200,
+//           "height": 150,
+//           "properties": {
+//             "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=60",
+//             "alt": "pexels-binyaminmellish-1396132.jpg",
+//             "borderRadius": 0,
+//             "filter": "none",
+//             "isBackground": true,
+//             "backgroundMode": 0,
+//             "sectionRect": {
+//               "x": 1,
+//               "y": 1,
+//               "width": 500,
+//               "height": 500
+//             },
+//             "isImgPreview": false,
+//             "zIndex": 3,
+//             "isCrop": false
+//           },
+//           "id": "dfec91bd-dee3-404a-b250-fc967ba5e2d6"
+//         }
+//       ],
+//       "background": {
+//         "color": "#ffffff"
+//       }
+//     },
+//     {
+//       "id": "725f84da-e4f4-4f3f-95f6-f108140c181a",
+//       "name": "Page 6",
+//       "elements": [
+//         {
+//           "type": "image",
+//           "x": 0,
+//           "y": 0,
+//           "width": 316.6953125,
+//           "height": 316.6953125,
+//           "properties": {
+//             "src": "https://images.pexels.com/photos/259161/pexels-photo-259161.jpeg",
+//             "alt": "pexels-curtis-adams-1694007-3555615.jpg",
+//             "borderRadius": 0,
+//             "filter": "none",
+//             "isBackground": true,
+//             "backgroundMode": "section",
+//             "sectionRect": {
+//               "x": 0,
+//               "y": 0,
+//               "width": 316.6953125,
+//               "height": 316.6953125
+//             },
+//             "isImgPreview": false,
+//             "zIndex": 1,
+//             "isCrop": false,
+//             "rotation": 0
+//           },
+//           "id": "7d53daee-58bd-4999-abe4-7d4184714892",
+//           "rotation": 0
+//         },
+//         {
+//           "type": "image",
+//           "x": 290,
+//           "y": 21,
+//           "width": 410,
+//           "height": 336.1674107142857,
+//           "properties": {
+//             "src": "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg",
+//             "alt": "pexels-thgusstavo-2102587.jpg",
+//             "borderRadius": 0,
+//             "filter": "none",
+//             "isBackground": false,
+//             "backgroundMode": "section",
+//             "sectionRect": {
+//               "x": 1,
+//               "y": 1,
+//               "width": 500,
+//               "height": 500
+//             },
+//             "isImgPreview": false,
+//             "zIndex": 2,
+//             "isCrop": false
+//           },
+//           "id": "58a002b5-1050-4037-9bcb-9af1489c1ad7",
+//           "rotation": 0
+//         },
+//         {
+//           "type": "button",
+//           "x": 89,
+//           "y": 338,
+//           "width": 120,
+//           "height": 40,
+//           "properties": {
+//             "text": "Open Internal",
+//             "backgroundColor": "#3b82f6",
+//             "color": "#ffffff",
+//             "borderRadius": 9,
+//             "fontSize": 14,
+//             "fontWeight": "medium",
+//             "action": "click",
+//             "href": "https://jsonlint.com/",
+//             "openMode": "modal",
+//             "isPreview": false,
+//             "zIndex": 3
+//           },
+//           "id": "3290046a-7420-4d0f-a007-b12485ce93f5"
+//         },
+//         {
+//           "type": "text",
+//           "x": 197.00000000000003,
+//           "y": 262,
+//           "width": 335.3264025590551,
+//           "height": 87.06422244094489,
+//           "properties": {
+//             "text": "This is independent house ",
+//             "zIndex": 4,
+//             "color": "#191818"
+//           },
+//           "id": "b7e3b6db-0f21-4f8d-a629-47ae9338a1c8",
+//           "rotation": 0,
+//           "_editing": false
+//         }
+//       ],
+//       "background": {
+//         "color": "#ffffff"
+//       }
+//     }
+//   ],
+//   "createdAt": "2025-07-28T04:51:52.012Z",
+//   "updatedAt": "2025-07-28T04:51:52.012Z",
+//   "coverUrl": "https://images.pexels.com/photos/259950/pexels-photo-259950.jpeg"
+// }]
+
+{
+    "property_data": {
+        "@odata.context": "https://api.mlsprovider.com/odata/$metadata#Property",
+        "value": [
+            {
+                "ListingKey": "abc-xyz-123",
+                "ListingId": "MLS123456",
+                "StandardStatus": "Active",
+                "ListingContractDate": "2025-06-01T00:00:00Z",
+                "PropertyType": "Residential",
+                "PropertySubType": "Single Family Residence",
+                "ListPrice": 725000,
+                "OriginalListPrice": 750000,
+                "BedroomsTotal": 4,
+                "BathroomsTotalInteger": 3,
+                "BathroomsFull": 2,
+                "BathroomsHalf": 1,
+                "LivingArea": 2750,
+                "LotSizeArea": 0.35,
+                "LotSizeUnits": "Acres",
+                "YearBuilt": 2018,
+                "StreetNumber": "1234",
+                "StreetName": "Oakwood",
+                "StreetSuffix": "Dr",
+                "City": "San Diego",
+                "StateOrProvince": "CA",
+                "PostalCode": "92129",
+                "Country": "USA",
+                "Latitude": 32.9876,
+                "Longitude": -117.1234,
+                "PublicRemarks": "This beautifully maintained 4-bedroom home features modern updates, a spacious backyard, and is located in a quiet cul-de-sac near top-rated schools.",
+                "Photos": [],
+                "ListAgentName": "John Smith",
+                "ListAgentEmail": "john.smith@realtygroup.com",
+                "ListOfficeName": "Sunshine Realty",
+                "ListOfficePhone": "619-555-1234",
+                "ModificationTimestamp": "2025-07-15T16:45:00Z",
+                "MlsStatus": "Active",
+                "Cooling": "Central Air",
+                "Heating": "Forced Air",
+                "GarageSpaces": 2,
+                "AssociationFee": 150,
+                "AssociationFeeFrequency": "Monthly"
+            }
+        ],
+        "community_name": "Courtyards at Traditions",
+        "overview": "Golf courseLakeParkTrailsNestled in a premier Cumming location at Major's Road and Hwy. 9 is Traton's newest 55+ age-restricted community, Courtyards at Traditions. Just minutes from the area's best shopping, dining, recreation and health care facilities, this new 55+ age-restricted community will feature 42 thoughtfully crafted ranch homes offering beautiful and functional features including ample storage space, two-or-three-car garages, 10 ft. ceilings, gourmet kitchens with large islands, luxurious owner's suites, bonus room options and optional second levels for even more living space. In addition, each home will boast its own personal courtyard, perfect for soaking up the warm sun, enjoying a hot cup of coffee, sipping on ice cold sweet tea, planting the perfect container garden, entertaining guests and so much more! Lawncare is included at Courtyards at Traditions, which means our homeowners can leave their lawnmowers behind leaving more time for enjoying the best life has to offer. The community is ideally located just minutes from GA 400 and outstanding shopping, dining, social activities, trails and entertainment including Big Green Parkway, The Collection at Forsyth, Avalon, North Point Mall, Vickery Village, the Forsyth County YMCA and Onelife Fitness. Forsyth County is also known for its golf courses, festivals and local attractions such as the Sawnee Mountain Preserve and Lake Lanier. For over 50 years, locally-owned Traton Homes has been building quality homes of exceptional craftsmanship and value. We invite you to discover \"Altogether More\" prime location, outstanding quality and beautifully crafted home designs at Courtyards at Traditions.",
+        "features": [
+            "Golf course",
+            "Lake",
+            "Park",
+            "Trails"
+        ],
+        "neighborhood": "Community location7220 Major Road  Cumming, GA 300407220 Major Road  Cumming, GA 30040 Free brochure Get directions from: Please enter a valid location or select an item from the list. Show route Driving directions to sales center  View driving directions      Hide driving directions    This community is at the corner of Majors Rd. and Hwy 9 in Cumming. Heading North on 400, exit 12 (McFarland Pkwy)to the West (left). Turn Left on Union Hill Rd. and stay on until you hit Mullinax Rd. Turn Right on Post Rd. until you see Majors Rd. Turn left and community is on the corner. GPS address: 7220 Majors Rd. Cumming, Ga. 30040",
+        "neighborhood_map_link": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+        "school_details": [
+            "Kelly Mill Elementary School   Elementary school.\u00a0 Grades PK to 5.Public schoolTeacher - student ratio: 1:16Students enrolled: 1057   1180 Chamblee Gap Rd, Cumming, GA, 30040   678-965-4953 Hendricks Middle School   Middle school.\u00a0 Grades 6 to 8.Public schoolTeacher - student ratio: 1:19Students enrolled: 1346   4950 Hyde Rd, Cumming, GA, 30040   678-965-5038 Forsyth Central High School   High school.\u00a0 Grades 9 to 12.Public schoolTeacher - student ratio: 1:16Students enrolled: 2372   131 Almon C Hill Dr, Cumming, GA, 30040   770-887-8151"
+        ],
+        "amenities_details": [
+            "Amenities   Green programEnergy Efficient FeaturesOverall informationNeighborhood amenitiesCommunity & neighborhood   Local points of interestVickery VillageThe Collection at ForsythNorth Point MallLake   Health and fitnessForsyth County YMCAOneLife FitnessGolf CourseTrails   Community services & perksHOA Fees: $200/monthFirepitParkNeighborhood amenities    Grocery stores   Kroger1.06 miles away5550 Bethelview RdPublix1.27 miles away5475 Bethelview RdIngles Market1.40 miles away6055 Bethelview RdPublix2.42 miles away4900 Atlanta HwyKroger2.93 miles away1595 Peachtree Pkwy    Specialized stores   Nothing Bundt Cakes1.22 miles away410 Peachtree PkwyFrutta Bowls1.23 miles away410 Peachtree PkwyAmore Mio1.33 miles away5955 Bethelview RdCoppenrath USA1.41 miles away5991 Parkway North BlvdSugar & Sprinkles By Suj2.48 miles away4850 Sabino Bnd    Restaurants   Los Maguey1.09 miles away5456 Bethelview RdVendetti's Pizza, Pasta & Grill1.12 miles away5456 Bethelview RdTin Drum Asian Kitchen1.13 miles away410 Peachtree PkwyChicken Salad Chick1.13 miles away410 Peachtree PkwyChick'ncone1.13 miles away410 Peachtree Pkwy    Coffee shops   Starbucks1.06 miles away5550 Bethelview RdTropical Smoothie Cafe1.15 miles away5740 Steeplechase BlvdDunkin'1.16 miles away5470 Bethelview RdStarbucks1.30 miles away2320 Atlanta HwyStarbucks1.43 miles away435 Peachtree Pkwy    Shopping   CST Apparel Inc0.22 mile away6515 Oak Valley DrDSW Designer Shoe Warehouse1.10 miles away410 Peachtree PkwyJos. A Bank1.13 miles away410 Peachtree PkwyAmerican Eagle Store1.14 miles away410 Peachtree PkwyCopper Closet LLC1.14 miles away410 Peachtree Pkwy    Bars & nightlife   Marlow's Tavern1.18 miles away410 Peachtree PkwyCarrabba's Italian Grill1.32 miles away420 Peachtree PkwyRosati's Sports Pub1.46 miles away415 Peachtree PkwyVillage Italian2.13 miles away5772 N VickeryLongHorn Steakhouse3.32 miles away1135 Bluegrass CtPlease note this information may vary. If you come across anything inaccurate, please contact us."
+        ],
+        "builder_details": "Builder detailsTraton HomesFounded in 1971 by brothers Bill and Milburn Poston and based in Marietta, Georgia, family-owned Traton Homes is one of metro Atlanta\u2019s oldest home builders. We\u2019re also one of the most innovative, combining traditional building practices with a passion for the latest systems & styles. From full-featured townhomes to 55+ active adult homes to single-family detached homes, we build outstanding quality and value into every home. That means the best value today, and the opportunity for the best resale value tomorrow. We\u2019ve been honored with numerous awards over the years. We are an eight-time recipient of the Guildmaster Award for customer service excellence and have won more than 50 OBIE Awards presented by the Greater Atlanta HBA. Our proudest achievement is that countless homeowners have chosen us for a second, or even a third new home. We\u2019re also known as an employer of choice, and take pride in the loyalty of our team members. \u201cThere\u2019s something about a Traton home.\u201d We hear it often from real estate professionals and buyers. We\u2019re constantly working to elevate that \u201csomething,\u201d which we refer to as \u201cAltogether More!\u201d With over50 years in business, we know our buyers\u2019 wants and needs and where they want to live. Walkable communities, easy thoroughfare access, exceptional shopping and dining, and the conveniences that make life relaxing and fun. We also make it enjoyable to personalize your new home. At our Design Center you\u2019ll find a wide variety of options from which to choose. Our design consultants help buyers review these options and select features that turn a house into a one-of-a-kind home. At Traton Homes, we are happy to attract the newest generation of homeowners, even as we continue to delight their parents and grandparents who choose Traton time and time again.View full builder profile > View builder\u2019s website >"
+    },
+    "template_data": {
+        "id": "4bd4ea23-ec0f-48cd-b85c-d47a27bee7ad",
+        "name": "independent House 2",
+        "description": "",
+        "pages": [
+            {
+                "id": "cc34aa0d-9fe8-4ea1-a903-4235f00262fa",
+                "name": "Page 1",
+                "elements": [
+                    {
+                        "type": "image",
+                        "x": 559.8988262606258,
+                        "y": 0,
+                        "width": 140.10117373937422,
+                        "height": 105.07588030453066,
+                        "properties": {
+                            "src": "https://images.pexels.com/photos/279746/pexels-photo-279746.jpeg",
+                            "alt": "pexels-julia-kuzenkov-442028-1974596.jpg",
+                            "borderRadius": 0,
+                            "filter": "none",
+                            "isBackground": false,
+                            "backgroundMode": 0,
+                            "sectionRect": {
+                                "x": 1,
+                                "y": 1,
+                                "width": 500,
+                                "height": 500
+                            },
+                            "isImgPreview": false,
+                            "zIndex": 1
+                        },
+                        "id": "918e01dd-fce8-43f6-864c-5c5d8968b7fa",
+                        "rotation": 28.072971596308115
+                    },
+                    {
+                        "type": "image",
+                        "x": 385,
+                        "y": 72,
+                        "width": 200,
+                        "height": 150,
+                        "properties": {
+                            "src": "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg",
+                            "alt": "pexels-binyaminmellish-1396132.jpg",
+                            "borderRadius": 0,
+                            "filter": "none",
+                            "isBackground": true,
+                            "backgroundMode": 0,
+                            "sectionRect": {
+                                "x": 1,
+                                "y": 1,
+                                "width": 500,
+                                "height": 500
+                            },
+                            "isImgPreview": false,
+                            "zIndex": 2,
+                            "isCrop": false
+                        },
+                        "id": "c03b7f32-5d7a-4c24-9133-6f22d99eb8cf"
+                    },
+                    {
+                        "type": "button",
+                        "x": 221,
+                        "y": 214,
+                        "width": 120,
+                        "height": 40,
+                        "properties": {
+                            "text": "open modal",
+                            "backgroundColor": "#103776",
+                            "color": "#ffffff",
+                            "borderRadius": 31,
+                            "fontSize": 14,
+                            "fontWeight": "medium",
+                            "action": "click",
+                            "href": "https://www.nzminds.com/",
+                            "openMode": "modal",
+                            "isPreview": true,
+                            "zIndex": 3
+                        },
+                        "id": "041b4d7b-d333-4ffd-84dd-0cdc1407fa91"
+                    },
+                    {
+                        "type": "button",
+                        "x": 430,
+                        "y": 36,
+                        "width": 120,
+                        "height": 40,
+                        "properties": {
+                            "text": "External",
+                            "backgroundColor": "#14cedf",
+                            "color": "#ffffff",
+                            "borderRadius": 6,
+                            "fontSize": 14,
+                            "fontWeight": "medium",
+                            "action": "click",
+                            "href": "https://ant.design/components/upload",
+                            "openMode": "newtab",
+                            "isPreview": false,
+                            "zIndex": 4
+                        },
+                        "id": "158b3619-6de0-4354-94c7-8343b9ea816a"
+                    }
+                ],
+                "background": {
+                    "color": "#ffffff"
+                }
+            },
+            {
+                "id": "2fe4569b-d44d-474b-a3c0-ec8c1f1fd8c9",
+                "name": "Page 2",
+                "elements": [
+                    {
+                        "type": "button",
+                        "x": 119,
+                        "y": 77,
+                        "width": 120,
+                        "height": 40,
+                        "properties": {
+                            "text": "Flip Button",
+                            "backgroundColor": "#3bf6d1",
+                            "color": "#131212",
+                            "borderRadius": 6,
+                            "fontSize": 14,
+                            "fontWeight": "medium",
+                            "action": "click",
+                            "href": "https://www.nzminds.com/",
+                            "openMode": "modal",
+                            "isPreview": false,
+                            "zIndex": 1,
+                            "flipX": true
+                        },
+                        "id": "39f52f01-39d5-4ae2-aa88-143b6de2da6a"
+                    },
+                    {
+                        "type": "image",
+                        "x": 210,
+                        "y": 100,
+                        "width": 200,
+                        "height": 150,
+                        "properties": {
+                            "src": "https://images.pexels.com/photos/259950/pexels-photo-259950.jpeg",
+                            "alt": "pexels-curtis-adams-1694007-3555615.jpg",
+                            "borderRadius": 0,
+                            "filter": "none",
+                            "isBackground": true,
+                            "backgroundMode": 0,
+                            "sectionRect": {
+                                "x": 1,
+                                "y": 1,
+                                "width": 500,
+                                "height": 500
+                            },
+                            "isImgPreview": false,
+                            "zIndex": 2,
+                            "flipX": true,
+                            "isCrop": false
+                        },
+                        "id": "cba1461c-48a8-4263-bb5d-d50f67cc5042"
+                    },
+                    {
+                        "type": "hotspot",
+                        "x": 500,
+                        "y": 98,
+                        "width": 32,
+                        "height": 32,
+                        "properties": {
+                            "tooltipHeader": "Flip property",
+                            "tooltipBody": "This is a custom tooltip for this hotspot.",
+                            "fill": "#ff5722",
+                            "stroke": "#fff",
+                            "strokeWidth": 2,
+                            "opacity": 1,
+                            "zIndex": 3
+                        },
+                        "id": "1f2806a0-288c-45bf-9ff4-672388802961",
+                        "rotation": 0
+                    }
+                ],
+                "background": {
+                    "color": "#ffffff"
+                }
+            },
+            {
+                "id": "7eff74a6-47f0-455f-b814-99f07461f083",
+                "name": "Page 3",
+                "elements": [
+                    {
+                        "type": "text",
+                        "x": 31,
+                        "y": 191,
+                        "width": 203,
+                        "height": 53,
+                        "properties": {
+                            "text": "Rooms",
+                            "zIndex": 1,
+                            "textType": "heading",
+                            "color": "#611212",
+                            "textAlign": "center",
+                            "fontFamily": "Georgia"
+                        },
+                        "id": "a2046fe8-3418-440e-81b6-0dd053cd74f4",
+                        "rotation": 0
+                    },
+                    {
+                        "type": "text",
+                        "x": 31,
+                        "y": 191,
+                        "width": 203,
+                        "height": 53,
+                        "properties": {
+                            "text": "Rooms",
+                            "zIndex": 1,
+                            "textType": "subheading",
+                            "color": "#611212",
+                            "textAlign": "center",
+                            "fontFamily": "Georgia"
+                        },
+                        "id": "p3046fe8-3418-440e-81b6-0dd053cd75f4",
+                        "rotation": 0
+                    },
+                    {
+                        "type": "image",
+                        "x": 114,
+                        "y": 105,
+                        "width": 200,
+                        "height": 150,
+                        "properties": {
+                            "src": "https://images.pexels.com/photos/462235/pexels-photo-462235.jpeg",
+                            "alt": "pexels-thgusstavo-2102587.jpg",
+                            "borderRadius": 0,
+                            "filter": "none",
+                            "isBackground": true,
+                            "backgroundMode": 0,
+                            "sectionRect": {
+                                "x": 1,
+                                "y": 1,
+                                "width": 500,
+                                "height": 500
+                            },
+                            "isImgPreview": false,
+                            "zIndex": 2,
+                            "isCrop": false
+                        },
+                        "id": "e22052b3-249d-42cd-835d-9bf92f9d17fe"
+                    }
+                ],
+                "background": {
+                    "color": "#ffffff"
+                }
+            },
+            {
+                "id": "10abbc80-841b-4f1f-845a-c00296195058",
+                "name": "Page 4",
+                "elements": [
+                    {
+                        "type": "text",
+                        "x": 195,
+                        "y": 106,
+                        "width": 204,
+                        "height": 54,
+                        "properties": {
+                            "text": "Location ",
+                            "zIndex": 1
+                        },
+                        "id": "d5b24ba3-f3c2-4259-8369-632ddaf0412d",
+                        "rotation": 0,
+                        "_editing": false
+                    },
+                    {
+                        "type": "map",
+                        "x": 338,
+                        "y": 206,
+                        "width": 41,
+                        "height": 41,
+                        "properties": {
+                            "location": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.798105117676!2d88.48798487428758!3d22.586653232457!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a020ac7b088374f%3A0x744b574c82e9efeb!2sEcospace%2C%20Premises%20-%2011F%2F12%2C%20Campus%20-%202B%2C%20Action%20Area%20II%2C%20Newtown%2C%20New%20Town%2C%20Chakpachuria%2C%20West%20Bengal%20700156!5e0!3m2!1sen!2sin!4v1753264690164!5m2!1sen!2sin\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>",
+                            "iconColor": "#1677ff",
+                            "iconSize": 32,
+                            "zIndex": 2
+                        },
+                        "id": "b1e9837a-2e58-4374-9017-a506ea4d4e7c",
+                        "rotation": 0
+                    },
+                    {
+                        "type": "image",
+                        "x": 100,
+                        "y": 100,
+                        "width": 200,
+                        "height": 150,
+                        "properties": {
+                            "src": "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg",
+                            "alt": "pexels-julia-kuzenkov-442028-1974596.jpg",
+                            "borderRadius": 0,
+                            "filter": "none",
+                            "isBackground": true,
+                            "backgroundMode": 0,
+                            "sectionRect": {
+                                "x": 1,
+                                "y": 1,
+                                "width": 500,
+                                "height": 500
+                            },
+                            "isImgPreview": false,
+                            "zIndex": 3,
+                            "isCrop": false
+                        },
+                        "id": "2eb124bb-8407-4e33-acc3-a43d15dc7c8f"
+                    }
+                ],
+                "background": {
+                    "color": "#ffffff"
+                }
+            },
+            {
+                "id": "7f5fe268-8dec-4944-9a0c-482af19d9200",
+                "name": "Page 5",
+                "elements": [
+                    {
+                        "type": "text",
+                        "x": 59.97278538231956,
+                        "y": 183.11523825098277,
+                        "width": 373.02721461768044,
+                        "height": 108.61447141923452,
+                        "properties": {
+                            "text": "2BHK Budget Flat\nSpacious Penthouse\nIndependent House with Garden\nLuxury Villa with Private Pool",
+                            "zIndex": 1,
+                            "color": "#d42145fa",
+                            "textType": "list",
+                            "fontFamily": "Comic Sans MS",
+                            "fontWeight": "bold"
+                        },
+                        "id": "8bf7518b-54d1-4411-9e17-0213bc77a22b",
+                        "rotation": 6.617309244675222
+                    },
+                    {
+                        "type": "hyperlink",
+                        "x": 414.0018528553096,
+                        "y": 221.14252974398403,
+                        "width": 253.5574156746032,
+                        "height": 62.83320932539683,
+                        "properties": {
+                            "text": "Click Here",
+                            "href": "https://example.com",
+                            "color": "#0dd427",
+                            "fontSize": 27,
+                            "underline": true,
+                            "zIndex": 2
+                        },
+                        "id": "447afbfa-f9ca-4af2-a06c-696fa90f2105",
+                        "rotation": 356.19518370229514
+                    },
+                    {
+                        "type": "image",
+                        "x": 100,
+                        "y": 100,
+                        "width": 200,
+                        "height": 150,
+                        "properties": {
+                            "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=60",
+                            "alt": "pexels-binyaminmellish-1396132.jpg",
+                            "borderRadius": 0,
+                            "filter": "none",
+                            "isBackground": true,
+                            "backgroundMode": 0,
+                            "sectionRect": {
+                                "x": 1,
+                                "y": 1,
+                                "width": 500,
+                                "height": 500
+                            },
+                            "isImgPreview": false,
+                            "zIndex": 3,
+                            "isCrop": false
+                        },
+                        "id": "dfec91bd-dee3-404a-b250-fc967ba5e2d6"
+                    }
+                ],
+                "background": {
+                    "color": "#ffffff"
+                }
+            },
+            {
+                "id": "725f84da-e4f4-4f3f-95f6-f108140c181a",
+                "name": "Page 6",
+                "elements": [
+                    {
+                        "type": "image",
+                        "x": 0,
+                        "y": 0,
+                        "width": 316.6953125,
+                        "height": 316.6953125,
+                        "properties": {
+                            "src": "https://images.pexels.com/photos/259161/pexels-photo-259161.jpeg",
+                            "alt": "pexels-curtis-adams-1694007-3555615.jpg",
+                            "borderRadius": 0,
+                            "filter": "none",
+                            "isBackground": true,
+                            "backgroundMode": "section",
+                            "sectionRect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 316.6953125,
+                                "height": 316.6953125
+                            },
+                            "isImgPreview": false,
+                            "zIndex": 1,
+                            "isCrop": false,
+                            "rotation": 0
+                        },
+                        "id": "7d53daee-58bd-4999-abe4-7d4184714892",
+                        "rotation": 0
+                    },
+                    {
+                        "type": "image",
+                        "x": 290,
+                        "y": 21,
+                        "width": 410,
+                        "height": 336.1674107142857,
+                        "properties": {
+                            "src": "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg",
+                            "alt": "pexels-thgusstavo-2102587.jpg",
+                            "borderRadius": 0,
+                            "filter": "none",
+                            "isBackground": false,
+                            "backgroundMode": "section",
+                            "sectionRect": {
+                                "x": 1,
+                                "y": 1,
+                                "width": 500,
+                                "height": 500
+                            },
+                            "isImgPreview": false,
+                            "zIndex": 2,
+                            "isCrop": false
+                        },
+                        "id": "58a002b5-1050-4037-9bcb-9af1489c1ad7",
+                        "rotation": 0
+                    },
+                    {
+                        "type": "button",
+                        "x": 89,
+                        "y": 338,
+                        "width": 120,
+                        "height": 40,
+                        "properties": {
+                            "text": "Open Internal",
+                            "backgroundColor": "#3b82f6",
+                            "color": "#ffffff",
+                            "borderRadius": 9,
+                            "fontSize": 14,
+                            "fontWeight": "medium",
+                            "action": "click",
+                            "href": "https://jsonlint.com/",
+                            "openMode": "modal",
+                            "isPreview": false,
+                            "zIndex": 3
+                        },
+                        "id": "3290046a-7420-4d0f-a007-b12485ce93f5"
+                    },
+                    {
+                        "type": "text",
+                        "x": 197.00000000000003,
+                        "y": 262,
+                        "width": 335.3264025590551,
+                        "height": 87.06422244094489,
+                        "properties": {
+                            "text": "This is independent house ",
+                            "zIndex": 4,
+                            "color": "#191818"
+                        },
+                        "id": "b7e3b6db-0f21-4f8d-a629-47ae9338a1c8",
+                        "rotation": 0,
+                        "_editing": false
+                    }
+                ],
+                "background": {
+                    "color": "#ffffff"
+                }
+            }
+        ],
+        "createdAt": "2025-07-28T04:51:52.012Z",
+        "updatedAt": "2025-07-28T04:51:52.012Z",
+        "coverUrl": "https://images.pexels.com/photos/259950/pexels-photo-259950.jpeg"
+    }
+}
